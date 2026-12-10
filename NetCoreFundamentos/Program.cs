@@ -16,12 +16,7 @@ Console.WriteLine("Introduce el año: ");
 int anyo = int.Parse(Console.ReadLine() ?? string.Empty);
 
 Console.WriteLine("El dia de la semana es: " + Class02DiaSemana.GetDiaSemana(dia, mes, anyo));
-
-
-
-
-
-//Console.WriteLine("Introduce tu nombre");
+ //Console.WriteLine("Introduce tu nombre");
 //string nombre = Console.ReadLine() ?? string.Empty;
 
 //string respuesta = Class01Prueba.MensajeBienvenida(nombre);
