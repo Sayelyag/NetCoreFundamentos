@@ -10,11 +10,13 @@ internal class Program
         persona.Nombre = "Juan";
         persona.Apellidos = "Perez";
         persona.Edad = 30;
-
+        persona.Genero = TipoGenero.Masculino;
+        persona.Nacionalidad = Paises.España;
         Console.WriteLine("Nombre: " + persona.Nombre);
         Console.WriteLine("Apellidos: " + persona.Apellidos);
         Console.WriteLine("Edad: " + persona.Edad);
-
+        Console.WriteLine("Genero: " + persona.Genero);
+        Console.WriteLine("Nacionalidad: " + persona.Nacionalidad);
         //Console.WriteLine("Introduzca un texto: ");
         //string texto = Console.ReadLine();
         //string resultado = Class04ReverseString.ReverseString(texto);

@@ -1,43 +1,66 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
-
 namespace LibreriasNetCore
 {
     public enum TipoGenero
     {
-        Masculino = 0,
-        Femenino = 1,
+        Hombre = 0,
+        Mujer = 1,
         Otro = 2
     }
-    public class Personas
+
+    public enum Paises { España, Brasil, EEUU }
+    public class Persona
     {
-        private string _nombre;
-        private string _apellidos;
-        private int _edad;
-        public string Nombre
-        {
-            get { return _nombre; }
-            set { this._nombre = value; }
-        }
 
-        public string Apellidos
-        {
-            get { return _apellidos; }
-            set { this._apellidos = value; }
-        }
-
+        #region Propiedades
+        public string Nombre { get; set; }
+        public string Apellidos { get; set; }
+        private int _Edad;
         public int Edad
         {
-            get { return _edad; }
-            set {
-                if (value < 0){
-                    //error silencioso, no hacemos nada
-                    throw new Exception("La edad no puede ser negativa");
-                }else {
-                    this._edad = value;
-                } 
+            get
+            {
+                return _Edad;
             }
+            set
+            {
+                if (value < 0)
+                {
+                    throw new Exception("La edad no puede ser negativa");
+                }
+                else
+                {
+                    this._Edad = value;
+                }
+            }
+        }
+
+        private TipoGenero _Genero;
+        public TipoGenero Genero
+        {
+            get
+            {
+                return _Genero;
+            }
+            set
+            {
+                if (value != TipoGenero.Hombre && value != TipoGenero.Mujer && value != TipoGenero.Otro)
+                {
+                    throw new Exception("El género no es válido");
+                }
+                else
+                {
+                    this._Genero = value;
+                }
+            }
+        }
+        public Paises Pais { get; set; }
+        #endregion#region Metodos
+        public string Saludar()
+        {
+            return "Hola soy " + this.Nombre;
         }
     }
 }
