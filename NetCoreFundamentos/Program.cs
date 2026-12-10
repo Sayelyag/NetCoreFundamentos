@@ -1,22 +1,39 @@
 ﻿using NetCoreFundamentos;
 
 Console.WriteLine("Hello, Worldooooo!");
+
+//Console.WriteLine("Introduzca un texto: ");
+//string texto = Console.ReadLine();
+//string resultado = Class04ReverseString.ReverseString(texto);
+//Console.WriteLine(resultado);
+//string resultado = Class04ReverseString.ReverseStringBuilder(texto);
+//Console.WriteLine(resultado);
+
+
+Class05Colecciones.GenararColeccionNumeros();
+
+
+
+
 //TENEMOS TIPOS DE DATOS Y TODO SON CLASES
 //UNA CLASE ESTA COMPUESTA POR PROPIEDADES Y METODOS.
 //TENEMOS POO
 //TIPOS DE DATO
-Class01Prueba.MensajePrueba();
-Class02DiaSemana.GetDiaSemana(1, 1, 2024);
+//Class01Prueba.MensajePrueba();
+//Class02DiaSemana.GetDiaSemana(1, 1, 2024);
+//Class03NetCore.ExecClaseDateTime();
+//Class03NetCore.ExecClassChar();
+//Class03NetCore.ExecClassString();
 
-Console.WriteLine("Introduce el dia: ");
-int dia = int.Parse(Console.ReadLine() ?? string.Empty);
-Console.WriteLine("Introduce el mes: ");
-int mes = int.Parse(Console.ReadLine() ?? string.Empty);
-Console.WriteLine("Introduce el año: ");
-int anyo = int.Parse(Console.ReadLine() ?? string.Empty);
+//Console.WriteLine("Introduce el dia: ");
+//int dia = int.Parse(Console.ReadLine() ?? string.Empty);
+//Console.WriteLine("Introduce el mes: ");
+//int mes = int.Parse(Console.ReadLine() ?? string.Empty);
+//Console.WriteLine("Introduce el año: ");
+//int anyo = int.Parse(Console.ReadLine() ?? string.Empty);
 
-Console.WriteLine("El dia de la semana es: " + Class02DiaSemana.GetDiaSemana(dia, mes, anyo));
- //Console.WriteLine("Introduce tu nombre");
+//Console.WriteLine("El dia de la semana es: " + Class02DiaSemana.GetDiaSemana(dia, mes, anyo));
+//Console.WriteLine("Introduce tu nombre");
 //string nombre = Console.ReadLine() ?? string.Empty;
 
 //string respuesta = Class01Prueba.MensajeBienvenida(nombre);
