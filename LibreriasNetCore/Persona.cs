@@ -36,7 +36,6 @@ namespace LibreriasNetCore
                 }
             }
         }
-
         private TipoGenero _Genero;
         public TipoGenero Genero
         {
