@@ -11,11 +11,21 @@ director.Nombre = "EJEMPLO3";
 director.Apellidos = "EJEMPLO4";
 Console.WriteLine(empleados.GetNombreCompeto());
 Console.WriteLine("Salario empleado: " + empleados.SalarioMinimo);
+Console.WriteLine("Dias vacaciones empleado: " + empleados.DiasVacaciones);
 Console.WriteLine("================================");
 Console.WriteLine(director.GetNombreCompleto());
 Console.WriteLine("Salario director: " + director.SalarioMinimo);
+Console.WriteLine("Dias vacaciones empleado: " + director.DiasVacaciones);
 
+List<Empleados> empleado = new List<Empleados>();
+empleado.Add(new Empleados() { Nombre = "Empleado 1", Apellidos = "Apellido 1" });
+empleado.Add(new Empleados() { Nombre = "Empleado 2", Apellidos = "Apellido 2" });
+empleado.Add(new Empleados() { Nombre = "Empleado 3", Apellidos = "Apellido 3" });
 
+foreach (Empleados emp in empleado)
+{
+    Console.WriteLine(emp.GetNombreCompleto());
+}
 //Persona persona = new Persona();
 //persona[e] = "Valor 1";
 //persona[1] = "Valor 2";
