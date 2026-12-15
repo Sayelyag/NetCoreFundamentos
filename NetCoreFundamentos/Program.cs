@@ -3,31 +3,40 @@ using TextCopy;
 using LibreriasNetCore;
 
 Console.WriteLine("Hello, Worldooooo!");
-Empleados empleados = new Empleados();
-empleados.Nombre = "EJEMPLO1";
-empleados.Apellidos = "EJEMPLO2";
-Director director = new Director();
-director.Nombre = "EJEMPLO3";
-director.Apellidos = "EJEMPLO4";
-Console.WriteLine(empleados.GetNombreCompeto());
-Console.WriteLine("Salario empleado: " + empleados.SalarioMinimo);
-Console.WriteLine("Dias vacaciones empleado: " + empleados.DiasVacaciones);
-Console.WriteLine("================================");
-Console.WriteLine(director.GetNombreCompleto());
-Console.WriteLine("Salario director: " + director.SalarioMinimo);
-Console.WriteLine("Dias vacaciones empleado: " + director.DiasVacaciones);
+Empleado empleado = new Empleado();
+empleado.Nombre = "Becario";
+empleado.Apellidos = "Net Core";
+Director dire = new Director();
+dire.Nombre = "Director";
+dire.Apellidos = "Net Core";
+Console.WriteLine(empleado.GetNombreCompleto());
+Console.WriteLine("Vacaciones empleado: " + empleado.GetDiasVacaciones());
+Console.WriteLine("--------------------------------");
+Console.WriteLine(dire.GetNombreCompleto());
+Console.WriteLine("Vacaciones director: " + dire.GetDiasVacaciones());
 
-List<Empleados> empleado = new List<Empleados>();
-empleado.Add(new Empleados() { Nombre = "Empleado 1", Apellidos = "Apellido 1" });
-empleado.Add(new Empleados() { Nombre = "Empleado 2", Apellidos = "Apellido 2" });
-empleado.Add(new Empleados() { Nombre = "Empleado 3", Apellidos = "Apellido 3" });
 
-foreach (Empleados emp in empleado)
+Console.WriteLine("Salario empleado: " + empleado.GetSalarioMinimo());
+Console.WriteLine("--------------------------------");
+Console.WriteLine(dire.GetNombreCompleto());
+Console.WriteLine("Salario director: " + dire.GetSalarioMinimo());
+
+List<Empleado> empleados = new List<Empleado>();
+empleados.Add(new Empleado() { Nombre = "Empleado 1", Apellidos = "Apellido 1" });
+empleados.Add(new Empleado() { Nombre = "Empleado 2", Apellidos = "Apellido 2" });
+empleados.Add(new Empleado() { Nombre = "Empleado 3", Apellidos = "Apellido 3" });
+empleados.Add(new Director() { Nombre = "Director 1", Apellidos = "Apellido 4" });
+
+foreach (Empleado emp in empleados)
 {
     Console.WriteLine(emp.GetNombreCompleto());
 }
+
+
+//empleado.Nombre = "Esclavo";
+
 //Persona persona = new Persona();
-//persona[e] = "Valor 1";
+//persona[0] = "Valor 1";
 //persona[1] = "Valor 2";
 //persona.Nombre = "Alumno";
 //persona.Apellidos = "Net Core";
@@ -41,6 +50,16 @@ foreach (Empleados emp in empleado)
 //Console.WriteLine("Apellidos: " + persona.Apellidos);
 //Console.WriteLine("Edad: " + persona.Edad);
 //Console.WriteLine("Género: " + persona.Genero);
+
+////Debemos crear primero el domicilio
+////persona.Domicilio = new Direccion();
+
+//persona.Domicilio.Calle = "Calle Falsa 123";
+//persona.Domicilio.Ciudad = "Madrid";
+//persona.Domicilio.CodigoPostal = 28080;
+//Console.WriteLine("Domicilio: " + persona.Domicilio.Calle 
+//    + ", " + persona.Domicilio.Ciudad + ", " + persona.Domicilio.CodigoPostal);
+
 //Console.WriteLine("Introduzca un texto: ");
 ////string texto = Console.ReadLine();
 //string texto = ClipboardService.GetText();

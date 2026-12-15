@@ -5,26 +5,21 @@ using System.Text;
 
 namespace LibreriasNetCore
 {
-    public class Director : Empleados
+    public class Director : Empleado
     {
-        protected int SalarioMinimo { get; set; }
-        protected int DiasVacaciones { get; set; }
-        public Director()
-        {
-            Debug.WriteLine("Constructor de la clase Empleados");
-            this.SalarioMinimo = 2000;
-
-        }
-
-        public int GetSalarioMinimo()
-        {
-            return this.SalarioMinimo;
-        }
+        //SOBRESCRIBIMOS EL METODO DE VACACIONES
         public new int GetDiasVacaciones()
         {
+            //CAPTURAMOS LAS VACACIONES DE UN EMPLEADO
             int vacasempleado = base.GetDiasVacaciones();
             Debug.WriteLine("Vacaciones Director");
-            return vacasempleado;
+            return vacasempleado + 8;
+        }
+
+        public Director()
+        {
+            Debug.WriteLine("Constructor Director vacío");
+            this.SalarioMinimo += 200;
         }
     }
 }
