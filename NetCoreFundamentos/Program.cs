@@ -1,83 +1,94 @@
 ﻿using NetCoreFundamentos;
-using System;
+using TextCopy;
 using LibreriasNetCore;
-internal class Program
-{
-    private static void Main(string[] args)
-    {
-        Console.WriteLine("Hello, Worldooooo!");
-        Persona persona = new Persona();
-        persona.Nombre = "Juan";
-        persona.Apellidos = "Perez";
-        persona.Edad = 30;
-        persona.Genero = TipoGenero.Hombre;
-        Console.WriteLine("Nombre: " + persona.Nombre);
-        Console.WriteLine("Apellidos: " + persona.Apellidos);
-        Console.WriteLine("Edad: " + persona.Edad);
-        Console.WriteLine("Genero: " + persona.Genero);
-        //Console.WriteLine("Introduzca un texto: ");
-        //string texto = Console.ReadLine();
-        //string resultado = Class04ReverseString.ReverseString(texto);
-        //Console.WriteLine(resultado);
-        //string resultado = Class04ReverseString.ReverseStringBuilder(texto);
-        //Console.WriteLine(resultado);
+
+Console.WriteLine("Hello, Worldooooo!");
+Empleados empleados = new Empleados();
+empleados.Nombre = "EJEMPLO1";
+empleados.Apellidos = "EJEMPLO2";
+Director director = new Director();
+director.Nombre = "EJEMPLO3";
+director.Apellidos = "EJEMPLO4";
+Console.WriteLine(empleados.GetNombreCompeto());
+Console.WriteLine("Salario empleado: " + empleados.SalarioMinimo);
+Console.WriteLine("================================");
+Console.WriteLine(director.GetNombreCompleto());
+Console.WriteLine("Salario director: " + director.SalarioMinimo);
 
 
-        Class05Colecciones.GenararColeccionNumeros();
+//Persona persona = new Persona();
+//persona[e] = "Valor 1";
+//persona[1] = "Valor 2";
+//persona.Nombre = "Alumno";
+//persona.Apellidos = "Net Core";
+//persona.Edad = 26;
+//persona.Genero = TipoGenero.Mujer;
+//persona.Nacionalidad = Paises.Francia;
+//persona.Genero = (TipoGenero)1;
+//Console.WriteLine(persona.GetNombreCompleto());
+
+//Console.WriteLine("Nombre: " + persona.Nombre);
+//Console.WriteLine("Apellidos: " + persona.Apellidos);
+//Console.WriteLine("Edad: " + persona.Edad);
+//Console.WriteLine("Género: " + persona.Genero);
+//Console.WriteLine("Introduzca un texto: ");
+////string texto = Console.ReadLine();
+//string texto = ClipboardService.GetText();
+//string resultado = Class04ReverseString.ReverseString(texto);
+//Console.WriteLine(resultado);
+//Console.WriteLine(resultado);
+//string resultado = Class04ReverseString.ReverseStringBuilder(texto);
+//Console.WriteLine(resultado);
+//TENEMOS TIPOS DE DATOS Y TODO SON CLASES
+//UNA CLASE ESTA COMPUESTA POR PROPIEDADES Y METODOS.
+//TENEMOS POO
+//TIPOS DE DATO
+//Class03ClasesNetCore.ExecClaseDateTime();
+//Class03ClasesNetCore.ExecClassChar();
+//Class03ClasesNetCore.ExecClassString();
+//Console.WriteLine("Inicio de programa");
+//Console.WriteLine("Introduzca día: ");
+//int dia = int.Parse(Console.ReadLine());
+//Console.WriteLine("Introduzca mes: ");
+//int mes = int.Parse(Console.ReadLine());
+//Console.WriteLine("Introduzca año: ");
+//int anyo = int.Parse(Console.ReadLine());
+//string diaSemana = Class02DiaSemana.GetDiaSemana(dia, mes, anyo);
+//Console.WriteLine("El día de la semana es: " + diaSemana);
+//Class01Prueba.MensajePrueba();
+//Console.WriteLine("Dame tu nombre: ")
+//string nombre = Console.ReadLine();
+////podemos llamar a nuestro método en la clase Class01Prueba y pasarle un parametro
+//string respuesta = Class01Prueba.MensajeBienvenida(nombre);
+//Console.WriteLine(respuesta);
+//Console.WriteLine("Dame numero 1: ");
+//int num1 = int.Parse(Console.ReadLine());
+//Console.WriteLine("Dame número 2: ");
+//int num2 = int.Parse(Console.ReadLine());
+//int suma = Class01Prueba.SumarNumeros(num1, num2);
+//Console.WriteLine("La suma de los números es: " + suma);
 
 
 
-
-        //TENEMOS TIPOS DE DATOS Y TODO SON CLASES
-        //UNA CLASE ESTA COMPUESTA POR PROPIEDADES Y METODOS.
-        //TENEMOS POO
-        //TIPOS DE DATO
-        //Class01Prueba.MensajePrueba();
-        //Class02DiaSemana.GetDiaSemana(1, 1, 2024);
-        //Class03NetCore.ExecClaseDateTime();
-        //Class03NetCore.ExecClassChar();
-        //Class03NetCore.ExecClassString();
-
-        //Console.WriteLine("Introduce el dia: ");
-        //int dia = int.Parse(Console.ReadLine() ?? string.Empty);
-        //Console.WriteLine("Introduce el mes: ");
-        //int mes = int.Parse(Console.ReadLine() ?? string.Empty);
-        //Console.WriteLine("Introduce el año: ");
-        //int anyo = int.Parse(Console.ReadLine() ?? string.Empty);
-
-        //Console.WriteLine("El dia de la semana es: " + Class02DiaSemana.GetDiaSemana(dia, mes, anyo));
-        //Console.WriteLine("Introduce tu nombre");
-        //string nombre = Console.ReadLine() ?? string.Empty;
-
-        //string respuesta = Class01Prueba.MensajeBienvenida(nombre);
-        //Console.WriteLine(respuesta);
-
-        //Console.WriteLine("Dame numero 1: ");
-        //int num1 = int.Parse(Console.ReadLine() ?? string.Empty);
-        //Console.WriteLine("Dame numero 2: ");
-        //int num2 = int.Parse(Console.ReadLine() ?? string.Empty);
-        //int suma = Class01Prueba.SumarNumeros(num1, num2);
-        //Console.WriteLine("La suma de los numeros es: " + suma);
-
-        //int numero = 0;
-        //string texto = "Hola miercoles";
-
-
-        //texto = numero.ToString();
-        //float numeroDecimal = 4.5f;
-        //numero = (int)numeroDecimal;
-        //if (numero >= 0)
-        //{
-        //    Console.WriteLine("POSITIVO");
-        //}
-        //else if (numero <= 0)
-        //{
-        //    Console.WriteLine("NEGATIVO");
-        //}
-        //else
-        //{
-        //    Console.WriteLine("CERO");
-        //}
-        Console.WriteLine("Fin de programa");
-    }
-}
+//int numero = 0;
+//string texto = "Hola miercoles";
+////las conversiones son obligatorias
+////numero = Convert.ToInt32(texto); //esto nos va a dar error porque no se puede convertir un texto a numero
+//texto = numero.ToString(); //esto si se puede convertir un numero a texto
+//float numeroDecimal = 4.5f;
+//numero = (int)numeroDecimal;
+//if (numero >= 0)
+//{
+//    Console.WriteLine("Positivo");
+//}else if (numero <= 0)
+//{
+//    Console.WriteLine("Negativo");
+//}
+//else { 
+//    Console.WriteLine("Cero");
+//}
+//for (int i = 1; i <= 10; i++)
+//{
+//    Console.WriteLine("Valor de i: " + i);
+//}
+Console.WriteLine("Fin de programa");
